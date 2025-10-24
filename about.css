@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+  background-color:#1b263b;
+  background-image: url(final-header.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+h1, p{
+    color: #1b263b;
+}
+
+/*-Sudlanan sa meet the developers-*/
+
+
+.header-container{
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    background-color: #e0e1dd;
+    
+}
+
+.header-container h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: clamp(35px, 5vw, 90px);
+    
+}
+/*--------DEV CONTAINER A.K.A and sudlanan sa meet the developers-------*/
+.dev1-container{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  background-color: #e0e1dd;
+  max-width: 900px;
+  padding: 10px;
+  margin: 50px auto;
+  border-radius: 20px;
+
+  
+}
+
+.dev1-desc{
+  
+  height: 300px ;
+  width: 800px;
+  padding: 0 20px 0 0;
+  text-indent: 2rem;
+}
+
+.dev1-pic img{
+  object-fit: cover ;
+  height: 300px;
+  width: 200px;
+}
+
+.dev1-desc p{
+  text-align: justify;
+  padding: 20px;
+
+}
+
+
+.dev2-container{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  background-color: #e0e1dd;
+  max-width: 900px;
+  
+  padding: 10px;
+  margin: 50px auto;
+  border-radius: 20px;
+
+}
+
+.dev2-desc{
+  
+  height: 300px ;
+  width: 800px;
+  padding: 0 20px 0 0;
+  text-indent: 2rem;
+}
+
+.dev2-pic img{
+  object-fit: cover;
+  height: 300px;
+  width: 200px;
+}
+
+.dev2-desc p{
+  text-align: justify;
+  padding: 10px;
+}
+

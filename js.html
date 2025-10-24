@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Changing HTML Content</title>
+</head>
+<body>
+  <h2>What Can JavaScript Do?</h2>
+  <p id="demo">JavaScript can change HTML content.</p>
+  <button type="button" onclick="document.getElementById('demo').innerHTML = 'CCS 1!'">Click Me!</button>
+    
+  <img id="hometown" src="hometown-icon.png" style="width: 100px">
+
+  <!-- Buttons to change image -->
+  <button onclick="document.getElementById('hometown').src='hometown-icon.png'">Show Hometown Icon</button>
+  <button onclick="document.getElementById('hometown').src='dipolog-about.jpg'">Change Picture</button>
+
+  <button onclick="document.getElemetnById"> </button>
+
+  <select Name="Name_of_list_box" Size="Number_of_options" multiple="multiple">
+ <option> List item 1 </option>
+ <option> List item 2 </option>
+ <option> List item 3 </option>
+ <option> List item N </option>
+</select> 
+
+
+
+<h2>Send e-mail to someone@example.com:</h2>
+<form action="mailto:someone@example.com" method="post" enctype="text/plain">
+ Name:<br>
+ <input type="text" name="name_textbox"><br>
+ E-mail:<br>
+ <input type="text" name="email_textbox"><br>
+ Comment:<br>
+ <input type="text" name="comment_textbox" size="50"><br><br>
+ <input type="submit" value="Send_button">
+ <input type="reset" value="Reset_button">
+</form>
+
+
+<form>
+  <script src="samplejs.js">
+    <p>Enter input</p>
+  </script>
+</form>
+</body>
+</html>
